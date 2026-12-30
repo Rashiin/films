@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d0b09">
+<title>Rashin Farahani | AI films for jewellery and perfume</title>
+<meta name="description" content="Short cinematic AI films for jewellery and perfume brands, made from ordinary product photos.">
+<meta property="og:title" content="AI films for jewellery and perfume">
+<meta property="og:description" content="Cinematic product films by Rashin Farahani, made from ordinary product photos.">
+<meta property="og:image" content="https://rashiin.github.io/films/cover.jpg">
+<meta property="og:url" content="https://rashiin.github.io/films/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='11' fill='none' stroke='%23d9a441' stroke-width='5'/></svg>">
+<link rel="preload" href="marcellus.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Marcellus;src:url(marcellus.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Plex;font-weight:400;src:url(plex-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Plex;font-weight:600;src:url(plex-600.woff2) format("woff2");font-display:swap}
+:root{--bg:#0d0b09;--fg:#f4ece0;--mut:#b9ad9c;--gold:#e0ac4c}
+*{box-sizing:border-box}html{background:var(--bg);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--fg);font:400 17px/1.6 Plex,system-ui,sans-serif}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;margin:0;line-height:1.08;text-wrap:balance}
+p{margin:0}a{color:inherit}button{font:inherit}
+.hero{position:relative;height:100svh;min-height:520px;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(#0d0b0966,#0d0b0900 30%,#0d0b0900 45%,#0d0b09f2);pointer-events:none}
+.top{position:absolute;z-index:2;inset:0 0 auto;padding:max(20px,env(safe-area-inset-top)) var(--p) 0;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.in{position:absolute;z-index:2;inset:auto 0 0;padding:0 var(--p) max(36px,env(safe-area-inset-bottom))}
+:root{--p:clamp(18px,5vw,72px)}
+h1 span{white-space:nowrap}h1{font-size:clamp(38px,7.4vw,100px);max-width:12em}
+.in p{margin-top:14px;max-width:34em;font-size:18px}
+.b{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:6px;border:0;background:var(--gold);color:#1a1206;font-weight:600;text-decoration:none;cursor:pointer}
+.b.q{background:#0d0b09b3;color:var(--fg)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+main{padding:clamp(64px,10vw,130px) var(--p) 0;max-width:1500px;margin:auto}
+.f{margin-bottom:clamp(64px,9vw,120px)}
+.f.v{display:grid;gap:26px}
+.p{position:relative;display:block;width:100%;padding:0;border:0;background:#000;border-radius:4px;overflow:hidden;cursor:pointer;color:inherit}
+.p video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#000}
+.v .p{max-width:430px}.v .p video{aspect-ratio:9/16}
+.p i{position:absolute;left:18px;bottom:18px;font:600 17px/1 Plex,sans-serif;background:#0d0b09cc;padding:14px 18px;border-radius:6px}
+.p.on i{display:none}
+.t{display:flex;flex-wrap:wrap;gap:6px 40px;align-items:baseline;justify-content:space-between;margin-top:18px}
+.t h2{font-size:clamp(28px,4vw,50px)}.t p,.v p{color:var(--mut);max-width:30em}
+.v h2{font-size:clamp(34px,5vw,64px);margin-bottom:12px}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,2vw,28px);margin:30px 0 clamp(70px,10vw,130px)}
+.ba img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}.ba figure{margin:0}.ba figcaption{margin-top:10px;color:var(--mut)}
+.s h2{font-size:clamp(32px,5vw,64px);max-width:14em}
+.w{display:grid;gap:28px;margin-top:34px}.w h3{font-size:25px;margin-bottom:6px;color:var(--gold)}.w p{max-width:30em}
+.end{margin-top:clamp(70px,10vw,130px);padding:clamp(44px,7vw,90px) 0;border-top:1px solid #3a3127}
+.end h2{font-size:clamp(34px,6vw,80px);max-width:12em}.end p{margin:16px 0 26px;max-width:34em;font-size:18px}.end div{display:flex;flex-wrap:wrap;gap:12px}
+.end .b.q{background:#2a231b}
+footer{color:var(--mut);font-size:15px;padding-bottom:max(30px,env(safe-area-inset-bottom))}
+@media(min-width:800px){.f.v{grid-template-columns:minmax(0,430px) 1fr;gap:clamp(40px,7vw,110px);align-items:center}.w{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:480px){.end .b{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+<video id="reel" src="v/showreel.mp4" poster="v/showreel.jpg" muted loop playsinline aria-label="Showreel of jewellery and perfume films"></video>
+<div class="top"><span>Rashin Farahani</span><button class="b q" id="snd" type="button">Sound on</button></div>
+<div class="in"><h1><span>One photo in.</span> <span>A film out.</span></h1><p>Short cinematic AI films for jewellery and perfume brands, made from ordinary product photos.</p></div>
+</header>
+<main>
+<section class="f"><button class="p" type="button" aria-label="Play Wild, held in gold"><video src="v/leopard.mp4" poster="v/leopard.jpg" preload="none" playsinline></video><i>Play, 12 s</i></button><div class="t"><h2>Wild, held in gold</h2><p>Leopard ring. The pattern on the fur becomes the pattern on the ring.</p></div></section>
+<section class="f"><button class="p" type="button" aria-label="Play Dessert you can wear"><video src="v/lattafa.mp4" poster="v/lattafa.jpg" preload="none" playsinline></video><i>Play, 11 s</i></button><div class="t"><h2>Dessert you can wear</h2><p>Personal concept for a perfume I own. Not an official Lattafa ad.</p></div></section>
+<section class="s"><h2>It started on my desk</h2><div class="ba"><figure><img src="v/before.jpg" alt="Phone photo of the perfume bottle on a grey tray" loading="lazy"><figcaption>My phone photo</figcaption></figure><figure><img src="v/after.jpg" alt="The same perfume in the film, between two caramel waves" loading="lazy"><figcaption>A frame from the film</figcaption></figure></div></section>
+<section class="f v"><button class="p" type="button" aria-label="Play Iris"><video src="v/iris.mp4" poster="v/iris.jpg" preload="none" playsinline></video><i>Play, 18 s</i></button><div><h2>Iris</h2><p>Vertical perfume film for Reels and Stories. It begins in a kitchen and ends in a storm of petals and water.</p></div></section>
+<section class="f"><button class="p" type="button" aria-label="Play Carry the oasis"><video src="v/bracelet.mp4" poster="v/bracelet.jpg" preload="none" playsinline></video><i>Play, 10 s</i></button><div class="t"><h2>Carry the oasis</h2><p>Green bead bracelet, from desert light to pool water.</p></div></section>
+<section class="f"><button class="p" type="button" aria-label="Play The night left a stone"><video src="v/turquoise.mp4" poster="v/turquoise.jpg" preload="none" playsinline></video><i>Play, 9 s</i></button><div class="t"><h2>The night left a stone</h2><p>Turquoise and coin ring under a changing moon.</p></div></section>
+<section class="s"><h2>What working together looks like</h2><div class="w"><div><h3>You send photos</h3><p>Three clear phone photos of the piece are enough to begin.</p></div><div><h3>I build the world</h3><p>You see the idea and one still image first. The film starts after you like it.</p></div><div><h3>Every shot is checked</h3><p>AI can change a stone or a logo. I compare each shot with your photos and cut or repair the wrong ones.</p></div></div></section>
+<section class="end"><h2>Have a piece that deserves a film?</h2><p>Tell me what it is and where the film will be used.</p><div><a class="b" href="https://ig.me/m/tryable.studio">Message me on Instagram</a><a class="b q" href="https://rashinfarahani.ir/en/">My website</a></div></section>
+<footer>All films are personal concepts made with AI tools and edited by Rashin Farahani. People shown are AI-generated.</footer>
+</main>
+<script>
+const reel=document.getElementById('reel'),snd=document.getElementById('snd'),all=[...document.querySelectorAll('.p')];
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)reel.play().catch(()=>{});
+const mute=m=>{reel.muted=m;snd.textContent=m?'Sound on':'Sound off'};
+snd.onclick=()=>{mute(!reel.muted);all.forEach(b=>b.firstChild.pause());reel.play()};
+new IntersectionObserver(e=>{if(!e[0].isIntersecting){reel.pause();mute(true)}else if(!matchMedia('(prefers-reduced-motion:reduce)').matches)reel.play().catch(()=>{})},{threshold:.15}).observe(reel);
+all.forEach(b=>{const v=b.firstChild;b.onclick=()=>{if(v.paused){all.forEach(o=>o!==b&&o.firstChild.pause());mute(true);v.play()}else v.pause()};
+v.onplay=()=>b.classList.add('on');v.onpause=()=>{b.classList.remove('on');b.querySelector('i').textContent=v.ended?'Play again':'Continue'}});
+</script>
+</body>
+</html>
